@@ -1,0 +1,30 @@
+# Python
+venv/
+__pycache__/
+*.pyc
+.env
+
+# Node
+node_modules/
+
+# PHP / Composer
+vendor/
+
+# IDE & System
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+# Build outputs
+dist/
+build/
+
+# Legacy PHP
+legacy_php/
+
+# Database backups
+database/
+
+# Electron
+*.exe
+*.blockmap
